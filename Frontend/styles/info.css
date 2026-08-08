@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: antiquewhite;
+    font-family: 'Rubik';
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 0;
+}
+
+h1{
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.container-informacoes {
+    background-color: white;
+    width: 100%;
+    max-width: 380px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 2px 2px 2px 2px rgb(75, 74, 74);
+}
+
+.lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background: whitesmoke;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.item:hover {
+    background-color: rgba(216, 213, 213, 0.788);
+}
+
+.item input{
+    width: 18px;
+    height: 18px;
+}
+
+.item:has(input:checked){
+    background: #d8ffd8;
+}
+
+.item input:checked + span{
+    text-decoration: line-through;
+    color: gray;
+}
+
+button{
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: rgb(221,57,7);
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: .2s;
+}
+
+button:hover {
+    background-color: rgb(170, 44, 5);
+}
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 20px 15px;
+    }
+
+    .container-informacoes {
+        padding: 20px;
+
+        border-radius: 10px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .item {
+        padding: 14px 12px;
+    }
+
+    .item input {
+        width: 20px;
+        height: 20px;
+    }
+
+    button {
+        padding: 14px;
+        font-size: 16px;
+    }
+}

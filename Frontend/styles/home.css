@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Rubik', sans-serif;
+    margin: 0;
+    background-color: antiquewhite;
+}
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    width: 100%;
+    padding: 15px 0;
+    background-color: rgb(201, 3, 3);
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.25);
+}
+
+header img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+    position: absolute;
+    left: 30px;
+    border: 3px solid white;
+}
+
+header h1 {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    text-align: center;
+    color: rgb(49, 49, 49);
+    font-size: 28px;
+}
+
+header h1 span {
+    color: whitesmoke;
+    font-size: 28px;
+}
+
+.checklist-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 60px;
+}
+
+.card {
+    text-align: center;
+    background-color: whitesmoke;
+    border-radius: 12px;
+    padding: 20px;
+    gap: 10px;
+    box-shadow: 1px 1px 1px 1px gray;
+    transition: transform .2s;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.card :hover {
+    transform: translateY(-5px);
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    background-color: #e6160f;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color .2s;
+}
+
+.btn:hover,
+.btn:visited{
+    color: white;
+    text-decoration: none;
+}
+
+.btn:hover {
+    background-color: #9c110c;
+}
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 12px 15px;
+        min-height: 85px;
+        overflow: hidden;
+    }
+
+    header img {
+        width: 50px;
+        height: 50px;
+        left: 15px;
+    }
+
+    header h1 {
+        font-size: 20px;
+        margin-left: 0 10px 0 65px;
+        line-height: 1.2;
+    }
+
+    header h1 span {
+        font-size: 20px;
+    }
+
+    .checklist-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 30px 20px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+
+    .btn {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        box-sizing: border-box;
+    }
+}
